@@ -9,7 +9,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export default defineConfig({
-  base: "/testfirm/", // <-- YE LINE ADD KARO
+  // Single file plugin ke sath "./" rakhna sab se behtar hai taake paths ka masla na ho
+  base: "./", 
 
   plugins: [react(), tailwindcss(), viteSingleFile()],
 
